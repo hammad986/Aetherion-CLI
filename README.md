@@ -495,3 +495,7 @@ MIT — see `cli/pyproject.toml` for the declared license metadata.
 ---
 
 <p align="center"><sub>Built for developers who would rather read the audit trail than trust the demo.</sub></p>
+
+---
+
+*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*
